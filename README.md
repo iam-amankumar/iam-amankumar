@@ -18,4 +18,7 @@
 - Create real-world **AI & Web Development** projects
 - Contribute to open-source repositories
 
-📫 **Connect with me:**bveer9069@gmail.com
+📫 ****Connect with me**
+ - **Email** bveer9069@gmail.com
+ - **Leetcode** 
+                     
